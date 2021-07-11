@@ -8,7 +8,7 @@
  - Now, run the `Matlab/EventGenFromFrames.m` script and be sure to set the correct value for `ReadPath` and `WritePath`.   
  - You can download an video of the propeller shot with a Nikon D850 camera at 1/4000 shutter speed, ISO 25600, F8 from [here](https://drive.google.com/file/d/13Qh28A4aRDiGssFcQ_4Y6vHVj5xGgUAj/view?usp=sharing), the image sequence for the same resized to 128x128 can be found [here](https://drive.google.com/file/d/16kigELyxNkGUYxuZfvlWU-CnlrGleI12/view?usp=sharing), the event sequence can be found [here](https://drive.google.com/file/d/16kigELyxNkGUYxuZfvlWU-CnlrGleI12/view?usp=sharing) and finally, the outputs of our network can be found [here](https://drive.google.com/file/d/14wT-j_GYUb3sefairUi_Iemd58yE1iWT/view?usp=sharing).
 
-Here's an example of non event data with EVPropNet output:
+Here's an example of non event data with EVPropNet output for the above sequence:
 
 
 ![D850 Sequence](https://github.com/prgumd/EVPropNet/blob/main/assests/D850Sequence.gif)
