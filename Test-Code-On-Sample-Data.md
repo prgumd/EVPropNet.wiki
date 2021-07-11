@@ -64,8 +64,3 @@ Rarely Used:
 - `--Suffix`: Suffix for Naming Network, only used if you want to use multiple networks
 - `--GT`: Ground Truth Path
 
-
-
-## TODO:
-- [ ] Remove unc and NetworkType
-- [ ] Rename TestSingle to Test
