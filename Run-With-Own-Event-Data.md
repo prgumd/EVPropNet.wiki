@@ -12,7 +12,7 @@ python BagToEvents.py --BagFileName='<Path_to_ROSBag_File>.bag' --TopicName='<RO
 
 An example is given below:
 ```python
-python BagToEvents2.py --BagFileName='Propellers.bag' --TopicName='/samsung/left/camera/events' --WriteFileName='./EVPropNet.csv'
+python BagToEvents.py --BagFileName='Propellers.bag' --TopicName='/samsung/left/camera/events' --WriteFileName='./EVPropNet.csv'
 ```
 
 - Finally, run the `CSVToEventFrames.m` MATLAB script by changing the `FileName` variable to the CSV file and `BasePath` to the folder in which CSV is present in order to obtain the event frames in `WriteBasePath`.
