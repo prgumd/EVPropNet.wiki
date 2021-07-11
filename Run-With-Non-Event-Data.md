@@ -9,7 +9,7 @@
  - You can download an video of the propeller shot with a Nikon D850 camera at 1/4000 shutter speed, ISO 25600, F8 from [here](https://drive.google.com/file/d/13Qh28A4aRDiGssFcQ_4Y6vHVj5xGgUAj/view?usp=sharing), the image sequence for the same resized to 128x128 can be found [here](https://drive.google.com/file/d/16kigELyxNkGUYxuZfvlWU-CnlrGleI12/view?usp=sharing), the event sequence can be found [here](https://drive.google.com/file/d/16kigELyxNkGUYxuZfvlWU-CnlrGleI12/view?usp=sharing) and finally, the outputs of our network can be found [here](https://drive.google.com/file/d/14wT-j_GYUb3sefairUi_Iemd58yE1iWT/view?usp=sharing).
 
 
-![alt text](assests/D850Outputs.gif)
+![D850 Sequence](https://github.com/prgumd/EVPropNet/blob/main/assests/D850Sequence.gif)
 
 
 Now follow the instructions of [Running Test Code On Sample data](Test-Code-On-Sample-Data) to run the test code on your own data. Note that this approach will not work as well as data collected from a real event camera. 
