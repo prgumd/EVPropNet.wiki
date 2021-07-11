@@ -20,10 +20,10 @@ We've tested the code on both Ubuntu 16.04 and 18.04 using Tensorflow 1.14 on GP
 
 ## Download Sample Data
 - Simulated data can be downloaded from [here]().
-- Real data can be downloaded from [here]().
+- Real data can be downloaded from [here](https://drive.google.com/file/d/1K077HEDimjG7k5a--9A2YfxXA-9MJRBk/view?usp=sharing).
 
 ## Download the model
-- The model for Float inputs from [here]().
+- The model for Float inputs from [here](https://drive.google.com/file/d/1o7SZeZ5gyt5m-fUEl8vFDg4gpftZVArq/view?usp=sharing).
 
 ## Running the code
 Run the Test code by using the following command from the `Code` folder
