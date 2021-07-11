@@ -6,9 +6,3 @@ Table of Contents:
 - [Running Test With Non Event Data](Run-With-Non-Event-Data)
 - [Running Train Code On Dataset](Running-Train-Code-On-Dataset)
 - [Generating Your Own Dataset](Generating-Your-Own-Dataset)
-
-# TODO
-- [ ] Find Matlab script for event frame creation from csv (Needs a lot of RAM)
-- [ ] Find Python script for ROSBag to CSV 
-- [ ] Upload Trained Models
-- [ ] Upload Dataset
