@@ -10,6 +10,7 @@
 
 
 ![D850 Sequence](https://github.com/prgumd/EVPropNet/blob/main/assests/D850Sequence.gif)
+![D850 Output](https://github.com/prgumd/EVPropNet/blob/main/assests/D850Outputs.gif)
 
 
 Now follow the instructions of [Running Test Code On Sample data](Test-Code-On-Sample-Data) to run the test code on your own data. Note that this approach will not work as well as data collected from a real event camera. 
