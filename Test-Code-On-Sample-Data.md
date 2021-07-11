@@ -52,7 +52,7 @@ Commonly used:
 - `--ImgFormat`: Image extension only used for M mode
 - `--WritePath`: Path to save results
 - `--Vis`: 0 for disabling and 1 for enabling visualization of outputs
-- `--ImgSize`: Image Size as a list, Default: [480, 480, 1]
+- `--ImgSize`: Image Size as a list, Default: [480,480,1] **Do not use spaces.**
  
 Deprecated:
 - `--NetworkType`
